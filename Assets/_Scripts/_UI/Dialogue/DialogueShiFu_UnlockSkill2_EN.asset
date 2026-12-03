@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: adcc747f17a285b41a02b01b23c77cc1, type: 3}
+  m_Name: DialogueShiFu_UnlockSkill2_EN
+  m_EditorClassIdentifier: 
+  _lines:
+  - Music to my ears is beautiful !
+  - I like what I'm hearing !
+  - Thank you !
+  - You've earned the right to learn another trick once again.
+  - Now, you can move some objects !
+  - In the northwest section of the market, you'll find crates or barrels that you
+    can move to reach the castle.
+  - Forge your own path, young Larron !
+  - Good luck !
+  _positionOffset: {x: 0, y: 0}

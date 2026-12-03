@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: adcc747f17a285b41a02b01b23c77cc1, type: 3}
+  m_Name: DialogueShiFu_Tavern_02_FR
+  m_EditorClassIdentifier: 
+  _lines:
+  - Haaa, on se rencontre enfin !
+  - "\xC7a fait bien longtemps que je suis ici !\nOn s'y sent bien, la nourriture
+    foisonne !"
+  - N'est-ce pas le paradis ?
+  - '**Brouhaha de la taverne**'
+  - Et mes voisins du dessus qui me tiennent compagnie...
+  - MOINS FORT LA-HAUT, ON NE S'ENTEND PLUS PARLER
+  - Hum hum, bref, je vais t'expliquer deux trois choses.
+  - "La potion que tu as trouv\xE9e en prison est un objet rare ! UN TRESOR !"
+  - "Tu en trouveras d'autres cach\xE9s un peu partout dans ce monde !"
+  - "Ram\xE8ne les moi, et je pourrais peut-\xEAtre m\xEAme te donner une r\xE9compense
+    !"
+  - "Ce que tu cherches pour rentrer chez toi se trouve pr\xE8s du Roi !"
+  - "Si tu veux rejoindre le ch\xE2teau, passer par la grande porte te sera impossible."
+  - Continue de faire n'importe quoi et de rendre fous les villageois !
+  - "Je t'apprendrai un autre de mes tours qui te permettra s\xFBrement d'entrer
+    dans le ch\xE2teau !"
+  - "Cours, d\xE9foule-toi et fais en sorte d'\xE9viter la prison !"
+  _positionOffset: {x: 0, y: 0}

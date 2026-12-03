@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: adcc747f17a285b41a02b01b23c77cc1, type: 3}
+  m_Name: DialogueShiFu_Tuto_02_EN
+  m_EditorClassIdentifier: 
+  _lines:
+  - Mmh...
+  - I think you haven't arrived at the right place...
+  - Teleportation using the potion has never been an exact science after all...
+  - Right, listen, I can teach you a few tricks that we raccoons know how to do.
+  - But for that, you'll have to do me a favour.
+  - I arrived here a long time ago...
+  - And the people in that village really gave me a hard time !
+  - So I retreated to the back room of the Tavern to be left in peace.
+  - I want revenge... And you're going to help me !
+  - Torment the locals just as they did to me !
+  - Steal their belongings, destroy their plantations, free the CHICKENS !
+  - Work it, but I want to hear them scream !
+  - But be careful, because they'll try to catch you the moment you disturb them.
+  - "Once I\u2019ve heard enough, I\u2019ll teach you a new trick that should enable
+    you to get to the market, where I am."
+  _positionOffset: {x: 0, y: 0}

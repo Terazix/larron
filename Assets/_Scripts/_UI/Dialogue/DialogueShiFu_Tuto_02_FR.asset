@@ -1,0 +1,34 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: adcc747f17a285b41a02b01b23c77cc1, type: 3}
+  m_Name: DialogueShiFu_Tuto_02_FR
+  m_EditorClassIdentifier: 
+  _lines:
+  - Euh...
+  - "Je crois que tu n'es pas arriv\xE9 \xE0 bonne destination..."
+  - "La t\xE9l\xE9portation via la potion n'a jamais \xE9t\xE9 une science exacte
+    apr\xE8s tout..."
+  - "Bon, \xE9coute, je peux t'apprendre quelques combines que nous autres Raton-Laveur
+    savons faire."
+  - Mais pour cela, tu vas devoir me rendre un service.
+  - "Je suis arriv\xE9e ici il y a longtemps..."
+  - Et les habitants de ce village m'ont rendu la vie dure !
+  - "Alors je me suis reclus dans la r\xE9serve de la taverne pour \xEAtre tranquille."
+  - Je veux me venger... Et tu vas m'aider !
+  - Tourmente les habitants comme ils l'ont fait avec moi !
+  - "Chaparde leurs biens, d\xE9truit leurs plantations, lib\xE8re les COCOTTES !"
+  - "D\xE9brouille toi, mais je veux les entendre rager !"
+  - "Mais fais attention, car ils essaieront de t'attraper \xE0 la seconde o\xF9
+    tu les d\xE9rangeras."
+  - "Lorsque j'en aurai assez entendu, je t'apprendrai un nouveau tour qui devrait
+    te permettre de te rendre au march\xE9, o\xF9 je suis."
+  _positionOffset: {x: 0, y: 0}

@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: adcc747f17a285b41a02b01b23c77cc1, type: 3}
+  m_Name: DialogueShiFu_UnlockSkill1_FR
+  m_EditorClassIdentifier: 
+  _lines:
+  - 'Hahaha je les entends d''ici !
+
+    PARFAIT !!!'
+  - "Tu as gagn\xE9 le droit d'apprendre un nouveau tour !"
+  - C'est simple, lorsque tu t'approches d'une surface un peu trop haute, tu peux
+    avancer vers elle pour grimper dessus !
+  - Ahahaha ! Surpris n'est-ce pas !?
+  - "Tu as d\xFB remarquer que tu ne peux pas passer par le chemin classique..."
+  - "Les gardes bloquent l'acc\xE8s."
+  - "Mais... Il existe un autre passage !\nIl y a une caisse \xE0 l'Est du village."
+  - "Tu pourras y grimper pour rejoindre le march\xE9 !"
+  - "Rejoins moi \xE0 la taverne d\xE8s que tu peux !"
+  _positionOffset: {x: 0, y: 0}

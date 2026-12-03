@@ -1,0 +1,31 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: adcc747f17a285b41a02b01b23c77cc1, type: 3}
+  m_Name: DialogueShiFu_UnlockSkill1_EN
+  m_EditorClassIdentifier: 
+  _lines:
+  - 'Hahaha, I can just hear them !
+
+    PERFECT !!!'
+  - You've earned the right to learn a new trick !
+  - It's simple, when you come up against a surface that's a bit too high, you can
+    just walk up to it and climb over it !
+  - Ha ha ha ! Surprised, aren't you ?!
+  - You must have noticed that you can go the usual way...
+  - The guards are blocking access.
+  - 'But... There''s another way through !
+
+    There''s a crate to the east of the
+    village.'
+  - You can climb up there to get to the market !
+  - Come and meet me at the tavern as soon as you can !
+  _positionOffset: {x: 0, y: 0}

@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: adcc747f17a285b41a02b01b23c77cc1, type: 3}
+  m_Name: DialogueShiFu_UnlockSkill2_FR
+  m_EditorClassIdentifier: 
+  _lines:
+  - "Douce m\xE9lodie \xE0 mes oreilles !"
+  - J'aime ce que j'entends !
+  - Je te remercie !
+  - "Tu as gagn\xE9 une nouvelle fois le droit d'apprendre un autre tour."
+  - "Maintenant tu peux d\xE9placer certains objets !"
+  - "Dans la partie nord-ouest du march\xE9, vous trouverez des caisses ou des tonneaux
+    que vous pouvez d\xE9placer pour atteindre le ch\xE2teau."
+  - "Cr\xE9e ton propre chemin jeune Larron !"
+  - Bonne chance !
+  _positionOffset: {x: 0, y: 0}

@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: adcc747f17a285b41a02b01b23c77cc1, type: 3}
+  m_Name: DialogueShiFu_Tuto_01_FR
+  m_EditorClassIdentifier: 
+  _lines:
+  - A-
+  - All-
+  - Allo ?
+  - "Hmm... \xC7a marche encore ce truc ? "
+  - Hmm... Hmm...
+  - "Je suis Racoon Shifu !\nJe peux te parler par la pens\xE9e."
+  - "Le temps presse, \xE0 moins que tu aimes ton nouvel appartement expos\xE9 plein
+    sud ?"
+  - "Je suis d\xE9j\xE0 venu ici, j'y ai laiss\xE9 une potion de t\xE9l\xE9portation
+    UNIQUE EN SON GENRE."
+  - "Elle te menera directement \xE0 moi ! Trouve l\xE0 !"
+  _positionOffset: {x: 0, y: 0}
